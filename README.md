@@ -48,6 +48,7 @@ It allows AI models to safely communicate with and control your local security t
 - [Hashcat MCP](https://github.com/MorDavid/hashcat-mcp) – Natural language-driven hash cracking.
 - [Nuclei MCP](https://github.com/addcontent/nuclei-mcp) – Fast vulnerability scanning with Nuclei via MCP.
 - [Illumio MCP](https://github.com/alexgoller/illumio-mcp-server) – AI-driven workload management and traffic flow analysis.
+- [Webin x402 Intelligence MCP Gateway](https://github.com/webinstudio-plugins/webin-x402-mcp-gateway) - Cloudflare Workers MCP server with `<1ms` prompt-injection & invisible Unicode Tag-Block firewall, live OSV.dev package CVE briefs, and DNS/SPF/DMARC/HTTPS security header audits.
 - [ZAP Mcp](https://github.com/dtkmn/mcp-zap-server) - Exposes ZAP actions as MCP tools. Eliminates manual CLI calls and brittle scripts.
 
 ---
