@@ -63,6 +63,7 @@ It allows AI models to safely communicate with and control your local security t
 - [VirusTotal MCP](https://github.com/BurtTheCoder/mcp-virustotal) – Query VT scans, URLs, and hashes.
 - [Shodan MCP](https://github.com/BurtTheCoder/mcp-shodan) – AI access to Shodan search and CVEs.
 - [AlienVault OTX MCP](https://github.com/mrwadams/otx-mcp) – Interface to OTX feeds and threat intel.
+- [QuorumProof MCP](https://quorumproof.com/docs/) - Free read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`) for deterministic live domain DNS, DMARC, SPF, CAA, and DNSSEC posture audits.
 - [ZoomEye MCP](https://github.com/zoomeye-ai/mcp_zoomeye) – Retrieve assets and dorks via ZoomEye API.
 - [ADEO CTI MCP](https://github.com/ADEOSec/mcp-shodan) – Shodan + VirusTotal threat analysis combo.
 - [DNStwist MCP](https://github.com/BurtTheCoder/mcp-dnstwist) – Detect phishing & typo domains.
