@@ -42,6 +42,7 @@ It allows AI models to safely communicate with and control your local security t
 ---
 
 ### 🔐 Security Tools
+- [TxGuard MCP](https://github.com/idioma/txguard) – Pre-sign EVM & Solana transaction, EIP-712 signature, and token honeypot security firewall for AI agent wallets (remote Streamable HTTP + stdio, 14 tools).
 - [Burp Suite MCP](https://github.com/PortSwigger/mcp-server) – Web app security testing via Burp Suite and AI.
 - [BloodHound MCP AI](https://github.com/MorDavid/BloodHound-MCP-AI) – AD attack path analysis with natural language.
 - [RoadRecon MCP](https://github.com/atomicchonk/roadrecon_mcp_server) – Azure AD enumeration via Claude/GPT.
