@@ -82,6 +82,7 @@ It allows AI models to safely communicate with and control your local security t
 - [Check Point Quantum MCP Server](https://github.com/CheckPointSW/mcp-servers) – AI-accessible Check Point firewall and threat management.
 - [Google Security Operations MCP](https://github.com/google/mcp-security) – Chronicle & Mandiant integration for threat detection and incident response.
 - [Elastic Security MCP Server](https://github.com/elastic/mcp-server-elasticsearch) – SIEM and threat hunting with Elastic via natural language.
+- [Clayton SecOps & DevSecOps MCP](https://github.com/claytoncybersecurity/claytoncyber-mcp) – Keyless, zero-auth remote Streamable HTTP security MCP servers: `/mcp/secops` (14 defensive SecOps, prompt-injection, MCP poisoning, IOC, MITRE ATT&CK, DMARC & CVSS4 tools), `/mcp/devsecops` (16 Terraform HCL, OpenAPI, IAM, Dockerfile, K8s, GHA, TLS, SSH & JWT auditors), and `/mcp/osint` (8 RIPEstat BGP/RPKI, OpenPGP, Shodan InternetDB & RDAP lookups).
 
 ---
 
