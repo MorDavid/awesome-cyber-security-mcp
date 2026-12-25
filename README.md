@@ -79,6 +79,7 @@ It allows AI models to safely communicate with and control your local security t
 ### 🏢 Enterprise, Cloud & Threat Intelligence MCP Servers
 - [Cloudflare MCP Server](https://github.com/cloudflare/mcp-server-cloudflare) – Secure your edge, APIs, and web apps using Cloudflare's WAF and services.
 - [AKTO MCP Server](https://www.akto.io/mcp) – Automate API discovery and security testing through LLMs.
+- [AntiRea MCP](https://github.com/dankezo/anti-rea-mcp) - Replays event streams and evaluates advisory signals for coordinated bot and agent abuse against your site or dataset. 
 - [Check Point Quantum MCP Server](https://github.com/CheckPointSW/mcp-servers) – AI-accessible Check Point firewall and threat management.
 - [Google Security Operations MCP](https://github.com/google/mcp-security) – Chronicle & Mandiant integration for threat detection and incident response.
 - [Elastic Security MCP Server](https://github.com/elastic/mcp-server-elasticsearch) – SIEM and threat hunting with Elastic via natural language.
