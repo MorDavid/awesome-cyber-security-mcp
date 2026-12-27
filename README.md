@@ -44,6 +44,7 @@ It allows AI models to safely communicate with and control your local security t
 ### 🔐 Security Tools
 - [Burp Suite MCP](https://github.com/PortSwigger/mcp-server) – Web app security testing via Burp Suite and AI.
 - [BloodHound MCP AI](https://github.com/MorDavid/BloodHound-MCP-AI) – AD attack path analysis with natural language.
+- [Commit Guardian](https://github.com/madiyarmoldakhmet-ai/cybersecyritybot) - Local-first AI AppSec MCP server with 14 deterministic SAST, taint, secret, CVE, and git-history scanners plus Proof-Carrying Self-Heal.
 - [RoadRecon MCP](https://github.com/atomicchonk/roadrecon_mcp_server) – Azure AD enumeration via Claude/GPT.
 - [Hashcat MCP](https://github.com/MorDavid/hashcat-mcp) – Natural language-driven hash cracking.
 - [Nuclei MCP](https://github.com/addcontent/nuclei-mcp) – Fast vulnerability scanning with Nuclei via MCP.
