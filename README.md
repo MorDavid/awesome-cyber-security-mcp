@@ -100,6 +100,7 @@ It allows AI models to safely communicate with and control your local security t
 - [AgentFence](https://github.com/agentfence/agentfence) – Platform for testing AI agent security vulnerabilities.
 - [AICA Agent](https://github.com/aica-iwg/aica-agent) – Autonomous intelligent cyberdefense agent.
 - [Pentagi](https://github.com/vxcontrol/pentagi) – Fully autonomous AI-powered penetration testing agent.
+- [RemMap](https://github.com/remmapai/remmap) - Local MCP server and CLI that finds AI agent, MCP and skill configs and audits them offline.
 - [Agentic Security Scanner](https://github.com/msoedov/agentic_security) – Vulnerability scanner for Agent Workflows and LLMs.
 ## 🤝 Contributing
 Want to add your MCP or improve this list?  
